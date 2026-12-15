@@ -26,3 +26,6 @@ gem "html-proofer", '>=5.0.7'
 gem "eip_validator", ">=0.8.2"
 
 gem "webrick", "~> 1.8" # needed for macOS builds
+gem "csv" # required on Ruby 3.4+, where csv is no longer a default gem
+gem "base64" # required on Ruby 3.4+, where base64 is no longer a default gem
+gem "bigdecimal" # required on Ruby 3.4+, where bigdecimal is no longer a default gem
