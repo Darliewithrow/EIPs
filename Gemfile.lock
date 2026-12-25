@@ -338,10 +338,10 @@ DEPENDENCIES
   bigdecimal
   csv
   eip_validator (>= 0.8.2)
-  github-pages (>= 228)
+  github-pages (>= 233, < 234)
   html-proofer (>= 5.0.7)
   minima (~> 2.0)
-  rubyzip (>= 3.7.1)
+  rubyzip (>= 3.7.1, < 4.0)
   tzinfo-data
   webrick (~> 1.8)
 
