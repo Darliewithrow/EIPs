@@ -12,7 +12,7 @@ gem "minima", "~> 2.0"
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
-  gem "github-pages", ">= 228"
+  gem "github-pages", ">= 233", "< 234"
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
@@ -30,4 +30,4 @@ gem "csv" # required on Ruby 3.4+, where csv is no longer a default gem
 gem "base64" # required on Ruby 3.4+, where base64 is no longer a default gem
 gem "bigdecimal" # required on Ruby 3.4+, where bigdecimal is no longer a default gem
 
-gem "rubyzip", ">= 3.7.1"
+gem "rubyzip", ">= 3.7.1", "< 4.0"
